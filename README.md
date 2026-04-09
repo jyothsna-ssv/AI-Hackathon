@@ -64,4 +64,4 @@ Your git commit history is part of the evaluation. Here is what a clean history 
 
 Think of your commit history as a log of how you think and work, not just a save button.
 
----
+---# AI-Hackathon
